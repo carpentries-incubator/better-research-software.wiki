@@ -1,0 +1,30 @@
+This document contains the steps for creating a release of the lesson on GitHub and publishing it to Zenodo. 
+
+The DOI for all lesson versions: [https://doi.org/10.5281/zenodo.12666088](https://doi.org/10.5281/zenodo.12666088).
+
+## Prepare the repository
+
+- Ensure the materials are complete and ready for release.
+
+## Create a GitHub release
+
+- Commit all final changes and push to the main branch (or merge from the dev branch if in use).
+- Go to the repository’s [Releases tab on GitHub](https://github.com/carpentries-incubator/better-research-software/releases).
+- Click Draft a new release.
+- Tag the release - normally we use the following notation for release labels "beta-MMMYYYY" (e.g. beta-Nov2024) 
+- Write a very short description/release notes summarising key changes.
+- Publish the release.
+
+## Archiving the release on Zenodo
+
+- GitHub–Zenodo integration is already set up, so Zenodo will automatically archive the release and assign a DOI.
+- Check Zenodo to ensure the release appears as expected and that the metadata (title, authors, description, license) is correct.
+
+## Citation information
+
+- Update the CITAITON.cff file - e.g. add missing authors, update the release version.
+- No need to update README.md to include the Zenodo DOI for the release as we are already pointing to the DOI that includes all versions (but worth checking)
+
+## Communicate the release
+
+- Share the DOI and GitHub release link as needed (e.g. in publications, presentations, or project websites).
