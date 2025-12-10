@@ -22,7 +22,7 @@ The DOI for all lesson versions: [https://doi.org/10.5281/zenodo.12666088](https
 
 ## Citation information
 
-- Update the [CITAITON.cff](https://github.com/carpentries-incubator/better-research-software/CITAITON.cff) file - e.g. add missing authors, update the release version.
+- Update the [CITATION.cff](https://github.com/carpentries-incubator/better-research-software/blob/main/CITATION.cff) file - e.g. add missing authors, update the release version.
 - No need to update README.md to include the Zenodo DOI for the release as we are already pointing to the DOI that includes all versions (but worth checking)
 
 ## Communicate the release
